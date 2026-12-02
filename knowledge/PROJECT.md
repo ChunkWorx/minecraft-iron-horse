@@ -26,6 +26,6 @@ seen: anyone riding one on the box.
 ## Shape
 
 No Java in the shipped mod. `devtools/art/build.py` writes every game file from
-`devtools/art/reference/motorcycle.bbmodel` through `minecraft mods/tools/bbgen/bike.py`; its numbers
+`devtools/art/reference/motorcycle.bbmodel` through `chunkworx/tools/bbgen/bike.py`; its numbers
 and where they come from are in `devtools/art/reference/SOURCES.md`. The gametest source set holds the
 GameTests and the booth, which presses the real jump key through `devtools/booth/xkey.py`.
